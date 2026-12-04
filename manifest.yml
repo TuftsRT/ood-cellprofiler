@@ -1,7 +1,6 @@
 ---
 name: CellProfiler GPU
-category: Interactive Apps
-subcategory: Bioinformatics
+category: Bioinformatics
 role: batch_connect
 description: |
   This app will launch [CellProfiler](https://cellprofiler.org/) on the
